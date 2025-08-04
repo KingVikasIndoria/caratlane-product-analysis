@@ -1,0 +1,26 @@
+{
+  "name": "caratlane-product-analysis",
+  "version": "1.0.0",
+  "description": "Web application for analyzing Caratlane products from Delhi/NCR stores",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node build.js"
+  },
+  "keywords": [
+    "caratlane",
+    "product-analysis",
+    "jewelry",
+    "delhi-ncr",
+    "data-visualization"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 

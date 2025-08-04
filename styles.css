@@ -1,0 +1,305 @@
+/* Custom styles for Caratlane Product Analysis */
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border-radius: 0.5rem;
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #dee2e6;
+    font-weight: 600;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.table td {
+    vertical-align: middle;
+    border-top: 1px solid #f1f3f4;
+}
+
+.product-name {
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 0.25rem;
+}
+
+.product-sku {
+    font-size: 0.8rem;
+    color: #6c757d;
+    font-family: 'Courier New', monospace;
+}
+
+.store-badge {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+}
+
+.price {
+    font-weight: 600;
+    color: #28a745;
+}
+
+.special-price {
+    color: #dc3545;
+    text-decoration: line-through;
+    font-size: 0.9rem;
+}
+
+.metal-badge {
+    background-color: #ffc107;
+    color: #212529;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.category-badge {
+    background-color: #17a2b8;
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+}
+
+.modal-body {
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.product-detail-row {
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.product-detail-row:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.product-detail-label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 0.25rem;
+}
+
+.product-detail-value {
+    color: #212529;
+}
+
+.json-display {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 0.25rem;
+    padding: 0.5rem;
+    font-family: 'Courier New', monospace;
+    font-size: 0.8rem;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.stats-card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.stats-card:hover {
+    transform: translateY(-2px);
+}
+
+.filter-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+.search-highlight {
+    background-color: #fff3cd;
+    padding: 0.1rem 0.2rem;
+    border-radius: 0.2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding: 0.5rem;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+    
+    .btn-sm {
+        padding: 0.2rem 0.4rem;
+        font-size: 0.75rem;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Animation for loading */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Tooltip styles */
+.tooltip-inner {
+    max-width: 300px;
+    text-align: left;
+}
+
+/* Badge variations */
+.badge-outline {
+    background-color: transparent;
+    border: 1px solid currentColor;
+}
+
+.badge-gold {
+    background-color: #ffd700;
+    color: #212529;
+}
+
+.badge-silver {
+    background-color: #c0c0c0;
+    color: #212529;
+}
+
+.badge-platinum {
+    background-color: #e5e4e2;
+    color: #212529;
+}
+
+/* Price formatting */
+.price-formatted {
+    font-family: 'Courier New', monospace;
+    font-weight: 600;
+}
+
+.price-original {
+    text-decoration: line-through;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.price-discount {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+/* Store-specific colors */
+.store-dwarka { background-color: #007bff; }
+.store-signature { background-color: #28a745; }
+.store-dlf { background-color: #ffc107; }
+.store-mg-road { background-color: #17a2b8; }
+.store-lajpat { background-color: #6f42c1; }
+.store-faridabad { background-color: #fd7e14; }
+.store-aipl { background-color: #e83e8c; }
+.store-select { background-color: #20c997; }
+.store-sector { background-color: #6c757d; }
+.store-pacific { background-color: #dc3545; }
+.store-mall-faridabad { background-color: #fd7e14; }
+.store-spectrum { background-color: #17a2b8; }
+.store-wave { background-color: #28a745; }
+.store-promenade { background-color: #6f42c1; }
+.store-good-earth { background-color: #ffc107; }
+.store-knowledge { background-color: #20c997; }
+.store-ambience { background-color: #e83e8c; }
+.store-gold-souk { background-color: #ffd700; color: #212529; }
+.store-sector-gurugram { background-color: #6c757d; }
+
+/* Pagination styles */
+#paginationContainer {
+    border-top: 1px solid #dee2e6;
+    padding-top: 1rem;
+}
+
+#pageNumbers .btn {
+    margin: 0 1px;
+    min-width: 35px;
+}
+
+#pageNumbers .btn-primary {
+    font-weight: 600;
+}
+
+.btn-group .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Loading optimization */
+.table tbody tr {
+    transition: opacity 0.2s ease-in-out;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.05);
+} 
